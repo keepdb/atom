@@ -4,4 +4,9 @@ dist/
 coverage/
 *.test
 *.wasm
-
+poc/web/node_modules/
+poc/web/dist/
+poc/web/public/wasm_exec.js
+poc/benchmark/bench-data.json
+poc/benchmark/bench-report.json
+poc/benchmark/bench-report.html

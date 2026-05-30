@@ -12,6 +12,7 @@
 - `atom` 负责声明式原子协议的 Collapse、Expand、Guard、Preset 匹配和 Feature Matrix 构建。
 - 本仓库不直接绑定 DuckDB、OR-Tools、Nuxt 或前端 UI。
 - WASM 消费封装放在 `@keepdb/wasm` 仓库的 `wasm.atom` 模块中维护。
+- `poc/` 存放当前 Go/WASM 声明式表单协议验证资料；生成的 `.wasm`、benchmark 数据和报告 JSON 不作为真相源提交。
 
 ## 实现约定
 
@@ -25,4 +26,3 @@
 ```bash
 go test ./...
 ```
-

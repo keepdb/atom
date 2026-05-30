@@ -1,5 +1,4 @@
-// Package atom provides the placeholder boundary for the KeepDB declarative
-// atom protocol engine.
+// Package atom provides the KeepDB declarative atom protocol engine PoC.
 package atom
 
 const (
@@ -7,7 +6,7 @@ const (
 	ModulePath = "github.com/keepdb/atom"
 
 	// Status marks the current repository state.
-	Status = "placeholder"
+	Status = "poc"
 )
 
 // Capability describes a planned atom engine capability.
@@ -35,4 +34,3 @@ func Capabilities() []Capability {
 	copy(capabilities, plannedCapabilities)
 	return capabilities
 }
-

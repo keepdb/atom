@@ -24,11 +24,26 @@ github.com/keepdb/atom
 
 ## 当前状态
 
-当前是占位仓库，已确定命名从 `atom-engine` 简化为 `atom`。
+当前是 PoC 仓库，已从 `/Users/benz/Codes/PoC/golang` 迁入声明式表单协议引擎：
+
+- 根包提供 `Collapse()` 和 `Expand()`，验证 JSON 配置与一维 Token 串的双向转换。
+- `cmd/wasm` 提供浏览器/JS 侧 `wasmCollapse` 与 `wasmExpand` 导出。
+- `poc/web` 保留 Vite WebAssembly demo。
+- `poc/benchmark` 保留阶梯压力测试脚本；完整 100 万级压测结果仍未确认，阶段性报告见 `docs/poc/阶段性压力测试报告.md`。
+
+## 命令
+
+```bash
+go test ./...
+make build-tinygo
+make copy-exec-tinygo
+make verify-wasm
+make bench-data
+make bench
+```
 
 ## 验证
 
 ```bash
 go test ./...
 ```
-

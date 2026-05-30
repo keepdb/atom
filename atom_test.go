@@ -6,7 +6,7 @@ func TestPlaceholderMetadata(t *testing.T) {
 	if ModulePath != "github.com/keepdb/atom" {
 		t.Fatalf("unexpected module path: %s", ModulePath)
 	}
-	if Status != "placeholder" {
+	if Status != "poc" {
 		t.Fatalf("unexpected status: %s", Status)
 	}
 }
@@ -22,4 +22,3 @@ func TestCapabilitiesReturnsCopy(t *testing.T) {
 		t.Fatal("Capabilities must return a copy")
 	}
 }
-
